@@ -1,0 +1,51 @@
+{
+  "categories": [
+    {
+      "id": "c1",
+      "name": "Điện thoại",
+      "description": "Danh mục điện thoại",
+      "status": "active"
+    },
+    {
+      "id": "c2",
+      "name": "Laptop",
+      "description": "Danh mục laptop",
+      "status": "active"
+    },
+    {
+      "id": "c3",
+      "name": "Phụ kiện",
+      "description": "Danh mục phụ kiện",
+      "status": "inactive"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "code": "SP-001",
+      "name": "iPhone 15",
+      "categoryId": "c1",
+      "price": 23000000,
+      "image": "",
+      "status": "active"
+    },
+    {
+      "id": "p2",
+      "code": "SP-002",
+      "name": "MacBook Air M2",
+      "categoryId": "c2",
+      "price": 28000000,
+      "image": "",
+      "status": "active"
+    },
+    {
+      "id": "p3",
+      "code": "SP-003",
+      "name": "Ốp lưng iPhone",
+      "categoryId": "c3",
+      "price": 150000,
+      "image": "",
+      "status": "inactive"
+    }
+  ]
+}
